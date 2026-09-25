@@ -16,6 +16,10 @@ export const certs: Line[] = [
     ],
   },
   getCertificateItem(
+    "Haskell Functional Programming II",
+    "https://pac.codes/files/Transcript_021384048_Castella_23092026_083839_en.pdf",
+  ),
+  getCertificateItem(
     "Haskell Functional Programming I",
     "https://pac.codes/files/Suoritusote_021384048_Castella_01092025_171618_en.pdf",
   ),
