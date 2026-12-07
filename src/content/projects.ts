@@ -12,6 +12,17 @@ interface Project {
 
 const projectsData: Project[] = [
   {
+    name: "Same Ink",
+    description: [
+      {
+        text: "VS Code extension that highlights code blocks in the Markdown preview with your current editor color theme.",
+      },
+    ],
+    technology: "TypeScript, VS Code API, Shiki",
+    github: "https://github.com/paccodes/same-ink",
+    live: "https://same-ink.pac.codes",
+  },
+  {
     name: "Naute",
     description: [
       {
@@ -20,6 +31,7 @@ const projectsData: Project[] = [
     ],
     technology: "React, AWS Lambda, Claude API",
     github: "https://github.com/paccodes/naute",
+    live: "https://naute.pac.codes",
   },
   {
     name: "WaniAnki",
@@ -70,17 +82,6 @@ const projectsData: Project[] = [
     technology: "React, Web Containers",
     github: "https://github.com/paccodes/pkgpeeker",
     live: "https://pkgpeeker.dev",
-  },
-  {
-    name: "Minesweeper",
-    description: [
-      {
-        text: "Classic Minesweeper in vanilla HTML/CSS/JS, with custom board sizes and mine counts.",
-      },
-    ],
-    technology: "HTML, CSS, JavaScript",
-    github: "https://github.com/paccodes/minesweeper",
-    live: "https://pac.codes/projects/minesweeper",
   },
 ];
 
